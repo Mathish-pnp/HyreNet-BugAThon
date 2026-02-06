@@ -1,0 +1,120 @@
+2026-02-06 20:12:16 - conftest - INFO - Setting up WebDriver
+2026-02-06 20:12:27 - src.pages.login_page - INFO - Starting login flow
+2026-02-06 20:12:27 - src.pages.login_page - INFO - Navigating to login page
+2026-02-06 20:12:31 - src.pages.base_page - INFO - Navigated to URL: https://app.hyrenet.in/
+2026-02-06 20:12:31 - src.pages.login_page - INFO - Entering email: hyrenet+bugathon@guvi.in
+2026-02-06 20:12:31 - src.utils.wait_helper - INFO - Element found: ('id', 'email')
+2026-02-06 20:12:31 - src.pages.base_page - INFO - Entered text 'hyrenet+bugathon@guvi.in' in element: ('id', 'email')
+2026-02-06 20:12:31 - src.pages.login_page - INFO - Entering password
+2026-02-06 20:12:31 - src.utils.wait_helper - INFO - Element found: ('id', 'password')
+2026-02-06 20:12:31 - src.pages.base_page - INFO - Entered text 'hyrenettest@123' in element: ('id', 'password')
+2026-02-06 20:12:31 - src.pages.login_page - INFO - Clicking login button
+2026-02-06 20:12:52 - src.utils.wait_helper - ERROR - Timeout waiting for element to be clickable: ('xpath', "//button[contains(text(), 'Login') or contains(text(), 'Sign In')]")
+2026-02-06 20:12:52 - src.pages.base_page - ERROR - Failed to click on element ('xpath', "//button[contains(text(), 'Login') or contains(text(), 'Sign In')]"): Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff66478f3d5
+	0x7ff66478f430
+	0x7ff6645310bd
+	0x7ff66458c2fe
+	0x7ff66458c60c
+	0x7ff6645dd187
+	0x7ff6645d9d08
+	0x7ff66457cb0c
+	0x7ff66457da53
+	0x7ff664a6b470
+	0x7ff664a6586d
+	0x7ff664a8621a
+	0x7ff6647ab235
+	0x7ff6647b3a5c
+	0x7ff664798844
+	0x7ff6647989f6
+	0x7ff66477eb87
+	0x7fffcdc4e8d7
+	0x7fffce80c53c
+
+2026-02-06 20:12:52 - conftest - INFO - Tearing down WebDriver
+2026-02-06 20:12:54 - conftest - INFO - Setting up WebDriver
+2026-02-06 20:12:55 - src.pages.login_page - INFO - Starting login flow
+2026-02-06 20:12:55 - src.pages.login_page - INFO - Navigating to login page
+2026-02-06 20:13:00 - src.pages.base_page - INFO - Navigated to URL: https://app.hyrenet.in/
+2026-02-06 20:13:00 - src.pages.login_page - INFO - Entering email: hyrenet+bugathon@guvi.in
+2026-02-06 20:13:00 - src.utils.wait_helper - INFO - Element found: ('id', 'email')
+2026-02-06 20:13:00 - src.pages.base_page - INFO - Entered text 'hyrenet+bugathon@guvi.in' in element: ('id', 'email')
+2026-02-06 20:13:00 - src.pages.login_page - INFO - Entering password
+2026-02-06 20:13:00 - src.utils.wait_helper - INFO - Element found: ('id', 'password')
+2026-02-06 20:13:00 - src.pages.base_page - INFO - Entered text 'hyrenettest@123' in element: ('id', 'password')
+2026-02-06 20:13:00 - src.pages.login_page - INFO - Clicking login button
+2026-02-06 20:13:20 - src.utils.wait_helper - ERROR - Timeout waiting for element to be clickable: ('xpath', "//button[contains(text(), 'Login') or contains(text(), 'Sign In')]")
+2026-02-06 20:13:20 - src.pages.base_page - ERROR - Failed to click on element ('xpath', "//button[contains(text(), 'Login') or contains(text(), 'Sign In')]"): Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff66478f3d5
+	0x7ff66478f430
+	0x7ff6645310bd
+	0x7ff66458c2fe
+	0x7ff66458c60c
+	0x7ff6645dd187
+	0x7ff6645d9d08
+	0x7ff66457cb0c
+	0x7ff66457da53
+	0x7ff664a6b470
+	0x7ff664a6586d
+	0x7ff664a8621a
+	0x7ff6647ab235
+	0x7ff6647b3a5c
+	0x7ff664798844
+	0x7ff6647989f6
+	0x7ff66477eb87
+	0x7fffcdc4e8d7
+	0x7fffce80c53c
+
+2026-02-06 20:13:20 - conftest - INFO - Tearing down WebDriver
+2026-02-06 20:13:23 - conftest - INFO - Setting up WebDriver
+2026-02-06 20:13:24 - src.pages.login_page - INFO - Starting login flow
+2026-02-06 20:13:24 - src.pages.login_page - INFO - Navigating to login page
+2026-02-06 20:13:27 - src.pages.base_page - INFO - Navigated to URL: https://app.hyrenet.in/
+2026-02-06 20:13:27 - src.pages.login_page - INFO - Entering email: hyrenet+bugathon@guvi.in
+2026-02-06 20:13:27 - src.utils.wait_helper - INFO - Element found: ('id', 'email')
+2026-02-06 20:13:27 - src.pages.base_page - INFO - Entered text 'hyrenet+bugathon@guvi.in' in element: ('id', 'email')
+2026-02-06 20:13:27 - src.pages.login_page - INFO - Entering password
+2026-02-06 20:13:27 - src.utils.wait_helper - INFO - Element found: ('id', 'password')
+2026-02-06 20:13:27 - src.pages.base_page - INFO - Entered text 'hyrenettest@123' in element: ('id', 'password')
+2026-02-06 20:13:27 - src.pages.login_page - INFO - Clicking login button
+2026-02-06 20:13:48 - src.utils.wait_helper - ERROR - Timeout waiting for element to be clickable: ('xpath', "//button[contains(text(), 'Login') or contains(text(), 'Sign In')]")
+2026-02-06 20:13:48 - src.pages.base_page - ERROR - Failed to click on element ('xpath', "//button[contains(text(), 'Login') or contains(text(), 'Sign In')]"): Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff66478f3d5
+	0x7ff66478f430
+	0x7ff6645310bd
+	0x7ff66458c2fe
+	0x7ff66458c60c
+	0x7ff6645dd187
+	0x7ff6645d9d08
+	0x7ff66457cb0c
+	0x7ff66457da53
+	0x7ff664a6b470
+	0x7ff664a6586d
+	0x7ff664a8621a
+	0x7ff6647ab235
+	0x7ff6647b3a5c
+	0x7ff664798844
+	0x7ff6647989f6
+	0x7ff66477eb87
+	0x7fffcdc4e8d7
+	0x7fffce80c53c
+
+2026-02-06 20:13:48 - conftest - INFO - Tearing down WebDriver
+2026-02-06 20:13:50 - conftest - INFO - Setting up WebDriver
+2026-02-06 20:13:51 - src.pages.login_page - INFO - Starting login flow
+2026-02-06 20:13:51 - src.pages.login_page - INFO - Navigating to login page
+2026-02-06 20:13:54 - src.pages.base_page - INFO - Navigated to URL: https://app.hyrenet.in/
+2026-02-06 20:13:54 - src.pages.login_page - INFO - Entering email: hyrenet+bugathon@guvi.in
+2026-02-06 20:13:54 - src.utils.wait_helper - INFO - Element found: ('id', 'email')
+2026-02-06 20:13:54 - src.pages.base_page - INFO - Entered text 'hyrenet+bugathon@guvi.in' in element: ('id', 'email')
+2026-02-06 20:13:54 - src.pages.login_page - INFO - Entering password
+2026-02-06 20:13:54 - src.utils.wait_helper - INFO - Element found: ('id', 'password')
+2026-02-06 20:13:54 - src.pages.base_page - INFO - Entered text 'hyrenettest@123' in element: ('id', 'password')
+2026-02-06 20:13:54 - src.pages.login_page - INFO - Clicking login button
+2026-02-06 20:14:07 - src.pages.base_page - ERROR - Failed to click on element ('xpath', "//button[contains(text(), 'Login') or contains(text(), 'Sign In')]"): ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))

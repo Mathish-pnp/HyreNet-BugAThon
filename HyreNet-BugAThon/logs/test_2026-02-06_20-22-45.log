@@ -1,0 +1,2 @@
+2026-02-06 20:22:45 - __main__ - INFO - Starting test execution: positive
+2026-02-06 20:22:45 - __main__ - INFO - Running command: C:\Users\user\Desktop\hnb\.venv\Scripts\python.exe -m pytest src/tests/ -m positive -v --html=reports/test_report.html --self-contained-html --tb=short

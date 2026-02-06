@@ -1,0 +1,73 @@
+pipeline {
+    agent any
+
+    environment {
+        WORKSPACE = '/var/lib/jenkins/workspace/HyreNet-BugAThon'
+        PYTHON_PATH = '/usr/bin/python3'
+    }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                git branch: 'main', url: 'https://github.com/yourusername/HyreNet-BugAThon.git'
+            }
+        }
+
+        stage('Install Dependencies') {
+            steps {
+                sh '''
+                    cd ${WORKSPACE}
+                    python3 -m pip install --upgrade pip
+                    pip3 install -r requirements.txt
+                '''
+            }
+        }
+
+        stage('Run Tests') {
+            steps {
+                sh '''
+                    cd ${WORKSPACE}
+                    pytest src/tests/ \
+                        --html=reports/test_report.html \
+                        --self-contained-html \
+                        -v \
+                        --tb=short
+                '''
+            }
+        }
+
+        stage('Generate Report') {
+            steps {
+                publishHTML([
+                    reportDir: '${WORKSPACE}/reports',
+                    reportFiles: 'test_report.html',
+                    reportName: 'Test Report',
+                    keepAll: true,
+                    alwaysLinkToLastBuild: true
+                ])
+            }
+        }
+    }
+
+    post {
+        always {
+            archiveArtifacts artifacts: 'reports/**,screenshots/**,logs/**', 
+                           allowEmptyArchive: true
+            
+            cleanWs()
+        }
+
+        failure {
+            emailext(
+                subject: 'HyreNet BugAThon Tests Failed',
+                body: 'Please check the test report for failures.',
+                to: '${BUILD_USER_EMAIL}',
+                attachmentsPattern: 'reports/**'
+            )
+        }
+
+        success {
+            echo 'All tests passed successfully!'
+        }
+    }
+}

@@ -1,0 +1,32 @@
+2026-02-06 20:22:47 - conftest - INFO - Setting up WebDriver
+2026-02-06 20:22:49 - src.utils.driver_factory - INFO - Chrome WebDriver created successfully
+2026-02-06 20:22:49 - conftest - INFO - WebDriver setup completed successfully
+2026-02-06 20:22:49 - src.pages.login_page - INFO - Starting login flow
+2026-02-06 20:22:49 - src.pages.login_page - INFO - Navigating to login page
+2026-02-06 20:22:55 - src.pages.base_page - INFO - Navigated to URL: https://app.hyrenet.in/
+2026-02-06 20:22:55 - src.pages.login_page - INFO - Entering email: hyrenet+bugathon@guvi.in
+2026-02-06 20:22:55 - src.utils.wait_helper - INFO - Element found: ('id', 'email')
+2026-02-06 20:22:55 - src.pages.base_page - INFO - Entered text in element: ('id', 'email')
+2026-02-06 20:22:55 - src.pages.login_page - INFO - Entering password
+2026-02-06 20:22:55 - src.utils.wait_helper - INFO - Element found: ('id', 'password')
+2026-02-06 20:22:55 - src.pages.base_page - INFO - Entered text in element: ('id', 'password')
+2026-02-06 20:22:55 - src.pages.login_page - INFO - Clicking login button
+2026-02-06 20:23:16 - src.utils.wait_helper - ERROR - Timeout waiting for element to be clickable: ('xpath', "//button[contains(text(), 'Login') or contains(text(), 'Sign In')]")
+2026-02-06 20:23:16 - src.pages.base_page - ERROR - Failed to click on element ('xpath', "//button[contains(text(), 'Login') or contains(text(), 'Sign In')]"): Timeout waiting for element to be clickable: ('xpath', "//button[contains(text(), 'Login') or contains(text(), 'Sign In')]")
+2026-02-06 20:23:16 - conftest - INFO - Tearing down WebDriver
+2026-02-06 20:23:19 - conftest - INFO - WebDriver teardown completed
+2026-02-06 20:23:19 - conftest - INFO - Setting up WebDriver
+2026-02-06 20:23:21 - src.utils.driver_factory - INFO - Chrome WebDriver created successfully
+2026-02-06 20:23:21 - conftest - INFO - WebDriver setup completed successfully
+2026-02-06 20:23:21 - src.pages.login_page - INFO - Starting login flow
+2026-02-06 20:23:21 - src.pages.login_page - INFO - Navigating to login page
+2026-02-06 20:23:24 - src.pages.base_page - INFO - Navigated to URL: https://app.hyrenet.in/
+2026-02-06 20:23:24 - src.pages.login_page - INFO - Entering email: hyrenet+bugathon@guvi.in
+2026-02-06 20:23:24 - src.utils.wait_helper - INFO - Element found: ('id', 'email')
+2026-02-06 20:23:24 - src.pages.base_page - INFO - Entered text in element: ('id', 'email')
+2026-02-06 20:23:24 - src.pages.login_page - INFO - Entering password
+2026-02-06 20:23:24 - src.utils.wait_helper - INFO - Element found: ('id', 'password')
+2026-02-06 20:23:25 - src.pages.base_page - INFO - Entered text in element: ('id', 'password')
+2026-02-06 20:23:25 - src.pages.login_page - INFO - Clicking login button
+2026-02-06 20:23:41 - src.utils.wait_helper - ERROR - Error waiting for element clickable ('xpath', "//button[contains(text(), 'Login') or contains(text(), 'Sign In')]"): ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-02-06 20:23:41 - src.pages.base_page - ERROR - Failed to click on element ('xpath', "//button[contains(text(), 'Login') or contains(text(), 'Sign In')]"): Error waiting for element clickable ('xpath', "//button[contains(text(), 'Login') or contains(text(), 'Sign In')]"): ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))

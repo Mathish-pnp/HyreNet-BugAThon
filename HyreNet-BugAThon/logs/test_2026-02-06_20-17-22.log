@@ -1,0 +1,22 @@
+2026-02-06 20:17:22 - __main__ - INFO - Starting test execution: login
+2026-02-06 20:17:22 - __main__ - INFO - Running command: C:\Users\user\Desktop\hnb\.venv\Scripts\python.exe -m pytest src/tests/ src/tests/test_login.py --tb=short
+2026-02-06 20:17:23 - conftest - INFO - Setting up WebDriver
+2026-02-06 20:17:23 - src.utils.driver_factory - INFO - Chrome WebDriver created successfully
+2026-02-06 20:17:23 - conftest - INFO - WebDriver setup completed successfully
+2026-02-06 20:17:47 - conftest - INFO - Tearing down WebDriver
+2026-02-06 20:17:50 - conftest - INFO - WebDriver teardown completed
+2026-02-06 20:17:50 - conftest - INFO - Setting up WebDriver
+2026-02-06 20:17:50 - src.utils.driver_factory - INFO - Chrome WebDriver created successfully
+2026-02-06 20:17:50 - conftest - INFO - WebDriver setup completed successfully
+2026-02-06 20:18:17 - conftest - INFO - Tearing down WebDriver
+2026-02-06 20:18:19 - conftest - INFO - WebDriver teardown completed
+2026-02-06 20:18:19 - conftest - INFO - Setting up WebDriver
+2026-02-06 20:18:20 - src.utils.driver_factory - INFO - Chrome WebDriver created successfully
+2026-02-06 20:18:20 - conftest - INFO - WebDriver setup completed successfully
+2026-02-06 20:18:44 - conftest - INFO - Tearing down WebDriver
+2026-02-06 20:18:47 - conftest - INFO - WebDriver teardown completed
+2026-02-06 20:18:47 - conftest - INFO - Setting up WebDriver
+2026-02-06 20:18:48 - src.utils.driver_factory - INFO - Chrome WebDriver created successfully
+2026-02-06 20:18:48 - conftest - INFO - WebDriver setup completed successfully
+2026-02-06 20:19:12 - conftest - INFO - Tearing down WebDriver
+2026-02-06 20:19:16 - __main__ - WARNING - Test execution interrupted by user
